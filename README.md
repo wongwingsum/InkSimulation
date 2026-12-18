@@ -17,3 +17,6 @@ TensorFlowを他に何か面白いことに活用できないかと興味を持�
 簡単に検証できるようになりました。
 また、生成AIに解説させながらさらに自分で整理することによって、初心者の状態からでも短時間で実装でき、
 コードをきれいに作り替えることができました。
+
+「![Gif](https://github.com/wongwingsum/InkSimulation/blob/main/nonStop.gif)」
+
